@@ -1,0 +1,87 @@
+Protel Design System Design Rule Check
+PCB File : G:\Altium PCB\Magnetic Encoder\Encoder\encoder_pcb.PcbDoc
+Date     : 30.11.26
+Time     : 10:51:35 PM
+
+Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net VCC Between Pad R2-2(83.5mm,52mm) on Top Layer And Pad 1K-1(89.325mm,52mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net VCC3v3 Between Pad C2-2(79.575mm,52mm) on Top Layer And Pad 1K-2(86.675mm,52mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C1-1(78.575mm,40.5mm) on Top Layer And Pad P2-3(78.98mm,44.5mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C1-1(78.575mm,40.5mm) on Top Layer And Pad R4-1(82.598mm,40.5mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net VCC Between Pad P2-1(78.98mm,48.5mm) on Multi-Layer And Pad C1-2(80.425mm,40.5mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net VCC Between Pad C1-2(80.425mm,40.5mm) on Top Layer And Pad R3-2(89.724mm,40.5mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C2-1(81.425mm,52mm) on Top Layer And Pad U1-4(82.184mm,44.595mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net VCC3v3 Between Pad C2-2(79.575mm,52mm) on Top Layer And Pad U1-2(82.184mm,47.135mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_1 Between Pad U1-8(86.816mm,48.405mm) on Top Layer And Pad J1-1(91.5mm,43.19mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_2 Between Pad U1-5(86.816mm,44.595mm) on Top Layer And Pad J1-2(91.5mm,45.73mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_3 Between Pad R3-1(91.276mm,40.5mm) on Top Layer And Pad J1-3(91.5mm,48.27mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_3 Between Pad U1-7(86.816mm,47.135mm) on Top Layer And Pad J1-3(91.5mm,48.27mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_4 Between Pad R2-1(85.052mm,52mm) on Top Layer And Pad J1-4(91.5mm,50.81mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net VCC Between Pad P2-1(78.98mm,48.5mm) on Multi-Layer And Pad U1-1(82.184mm,48.405mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetP2_2 Between Pad P2-2(78.98mm,46.5mm) on Multi-Layer And Pad U1-3(82.184mm,45.865mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P2-3(78.98mm,44.5mm) on Multi-Layer And Pad U1-4(82.184mm,44.595mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_4 Between Pad R2-1(85.052mm,52mm) on Top Layer And Pad U1-6(86.816mm,45.865mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net VCC Between Pad U1-1(82.184mm,48.405mm) on Top Layer And Pad R2-2(83.5mm,52mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_2 Between Pad U1-5(86.816mm,44.595mm) on Top Layer And Pad R4-2(88.402mm,40.5mm) on Top Layer 
+Rule Violations :19
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=0.254mm) (Preferred=0.254mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (0.147mm < 0.254mm) Between Pad C1-1(78.575mm,40.5mm) on Top Layer And Pad C1-2(80.425mm,40.5mm) on Top Layer [Top Solder] Mask Sliver [0.147mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.147mm < 0.254mm) Between Pad C2-1(81.425mm,52mm) on Top Layer And Pad C2-2(79.575mm,52mm) on Top Layer [Top Solder] Mask Sliver [0.147mm]
+Rule Violations :2
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (0.25mm < 0.254mm) Between Arc (80.747mm,48.405mm) on Top Overlay And Pad U1-1(82.184mm,48.405mm) on Top Layer [Top Overlay] to [Top Solder] clearance [0.25mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad C2-1(81.425mm,52mm) on Top Layer And Text "U1" (80.747mm,49.911mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad C2-2(79.575mm,52mm) on Top Layer And Text "P2" (77.089mm,51.206mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad J1-1(91.5mm,43.19mm) on Multi-Layer And Text "R3" (89.332mm,42.469mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad P2-3(78.98mm,44.5mm) on Multi-Layer And Text "C1" (77.572mm,42.596mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R4-1(82.598mm,40.5mm) on Top Layer And Track (83.377mm,38.8mm)(87.623mm,38.8mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R4-1(82.598mm,40.5mm) on Top Layer And Track (83.377mm,42.2mm)(87.623mm,42.2mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R4-2(88.402mm,40.5mm) on Top Layer And Track (83.377mm,38.8mm)(87.623mm,38.8mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.204mm < 0.254mm) Between Pad R4-2(88.402mm,40.5mm) on Top Layer And Track (83.377mm,42.2mm)(87.623mm,42.2mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.204mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.254mm) Between Pad U1-4(82.184mm,44.595mm) on Top Layer And Text "R4" (82.169mm,43.155mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
+Rule Violations :10
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "C1" (77.572mm,42.596mm) on Top Overlay And Track (77.95mm,43.275mm)(80.05mm,43.275mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "R3" (89.332mm,42.469mm) on Top Overlay And Track (90.165mm,41.73mm)(90.165mm,52.27mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (0.241mm < 0.254mm) Between Text "R3" (89.332mm,42.469mm) on Top Overlay And Track (90.165mm,44.46mm)(92.835mm,44.46mm) on Top Overlay Silk Text to Silk Clearance [0.241mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "R4" (82.169mm,43.155mm) on Top Overlay And Track (83.621mm,44.05mm)(83.621mm,48.95mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "R4" (82.169mm,43.155mm) on Top Overlay And Track (83.621mm,44.05mm)(85.379mm,44.05mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+Rule Violations :5
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 36
+Waived Violations : 0
+Time Elapsed        : 00:00:01
